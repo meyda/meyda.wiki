@@ -12,13 +12,14 @@ We welcome any and all contributions to Meyda, including filing issues, feature 
   * _THANK YOU!_
   * Please try and stick to a similar coding style to what currently exists. We intend to include a specified style in the future, but for now just try not to deviate too much.
   * Always work on the 'next version branch', whose name is the version number of the next release.
-  * If you're reading this before the build system happens, please remember to update `meyda.min.js`.
+  * Please remember to update `meyda.min.js` using the build system.
 
 Feedback can be sent to any of the core team via however you want. Our email addresses are available in the [Web Audio Conference Paper](doc.gold.ac.uk/~mu202hr/publications/RawlinsonSegalFiala_WAC2015.pdf), we're all easily accessible on Twitter. If we have enough interest, we may establish a mailing list.
 
 ## Updating `meyda.min.js`
 1. Remember to do it.
-2. Copy the source from `complex_array.js`, `fft.js`, and `meyda.js` (in this particular order) and  into your preferred minification software.
-3. Make sure you haven't broken anything (we will verify this before accepting pull requests)
-4. Submit your request.
-5. Pat yourself on the back for a job well done.
+2. Check you've got grunt-cli installed. If not, it's `npm install -g grunt-cli`. If you've not got npm installed, Google it!
+3. `npm install`
+4. `grunt`
+5. `git add . & git commit`
+6. Pat yourself on the back for a job well done.
