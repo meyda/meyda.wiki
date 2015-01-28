@@ -21,11 +21,11 @@ This is the version to which the paper "Meyda: an audio feature extraction libra
 * Automated unit testing
 * More audio features (potentially including but not limited to...)
 ** ITU-R BS.1770-3 loudness
-** chroma
-** autocorrelation
-** octave-band analysis
-** constant-q
-** spectral flux
+  * chroma
+  * autocorrelation
+  * octave-band analysis
+  * constant-q
+  * spectral flux
 * More windowing functions
 
 ### v1.2
