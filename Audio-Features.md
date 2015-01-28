@@ -15,6 +15,8 @@ The infinite integral of the squared signal. According to Lathi [2].
 
 The number of times that the signal crosses the zero value in the buffer. Corresponds to ZCR in jAudio.
 
+<br>
+<br> 
 ##Spectral Features
 
 ###AmplitudeSpectrum
@@ -62,6 +64,8 @@ Indicates whether or not the spectrum is skewed towards a particular range of va
 
 The "pointedness" of a spectrum, can be used to indicate "pitchiness".
 
+<br>
+<br> 
 ##Perceptual features
 
 ###Loudness
@@ -84,6 +88,9 @@ Perceived sharpness of the loudness Bark coefficients.
 
 A widely used metric for describing timbral characteristics based on the Mel scale. Implemented according to Huang [3], Davis [4], Grierson [5] and the [librosa](https://github.com/bmcfee/librosa) library.
 
+<br>
+<br> 
+
 ##Utility extractors
 
 ###Complex Spectrum
@@ -96,6 +103,9 @@ A `ComplexArray` object carrying both real and imaginary parts of the FFT.
 
 A simple `Float32Array` of sample values
 
+<br>
+<br> 
+
 ##Windowing functions
 
 ###Hanning
@@ -104,6 +114,8 @@ A simple `Float32Array` of sample values
 ###Hamming
 `Meyda.windowing(signalToBeWindowed, "hamming");`
 
+<br>
+<br> 
 
 ***
 
