@@ -26,7 +26,7 @@ This is the version to which the paper "Meyda: an audio feature extraction libra
   * constant-q
   * spectral flux
 * More windowing functions
-
+* Optimisation of the bark bands and mel scale
 ### v1.2
 #### Feature List
 * Higher level audio features, musical features
