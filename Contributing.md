@@ -11,6 +11,7 @@ We welcome any and all contributions to Meyda, including filing issues, feature 
 * Pull Requests
   * _THANK YOU!_
   * Please try and stick to a similar coding style to what currently exists. We intend to include a specified style in the future, but for now just try not to deviate too much.
+  * Always work on the 'next version branch', whose name is the version number of the next release.
   * If you're reading this before the build system happens, please remember to update `meyda.min.js`.
 
 Feedback can be sent to any of the core team via however you want. Our email addresses are available in the [Web Audio Conference Paper](doc.gold.ac.uk/~mu202hr/publications/RawlinsonSegalFiala_WAC2015.pdf), we're all easily accessible on Twitter. If we have enough interest, we may establish a mailing list.
