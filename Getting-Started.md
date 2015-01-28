@@ -50,3 +50,7 @@ setTimeout(function() {
 You can obtain information about the extractors' output by querying the `featureInfo` object
 `meyda.featureInfo['zcr'].type;`
 The return type of features can be either 'Number', 'Array', or 'multipleArrays', and the object definition can be found in `meyda.js`.
+
+Furthermore, you can change the windowing function used internally by Meyda, e.g. `meyda.windowingFunction = "hanning";`. You can also access the windowing function and use it externally by calling e.g. `meyda.windowing(signalToBeWindowed, "hamming");`, where `signalToBeWindowed` is a Javascript array.
+
+See the [Audio Features](audio-features) section for detailed information on currently supported features and windowing functions.
