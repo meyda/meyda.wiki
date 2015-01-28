@@ -31,9 +31,9 @@ This is the version to which the paper "Meyda: an audio feature extraction libra
 ### v1.2
 #### Feature List
 * Higher level audio features, musical features
-** Pitch detection
-** Onset detection
-** Tempo detection
+  * Pitch detection
+  * Onset detection
+  * Tempo detection
 * Multichannel support
 
 ### v1.3
