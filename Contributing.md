@@ -17,7 +17,7 @@ Feedback can be sent to any of the core team via however you want. Our email add
 
 ## Updating `meyda.min.js`
 1. Remember to do it.
-2. Copy the source from `meyda.js`, `fft.js`, and `complex_array.js` into your preferred minification software.
+2. Copy the source from `complex_array.js`, `fft.js`, and `meyda.js` (in this particular order) and  into your preferred minification software.
 3. Make sure you haven't broken anything (we will verify this before accepting pull requests)
 4. Submit your request.
 5. Pat yourself on the back for a job well done.
