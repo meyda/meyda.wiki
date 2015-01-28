@@ -1,4 +1,3 @@
-# Contributing
 We welcome any and all contributions to Meyda, including filing issues, feature requests, pull requests, feedback, and any other comments. The core contributors are quite limited on time, so we'd really appreciate if you could stick to the following few rules:
 
 ### Filing issues
