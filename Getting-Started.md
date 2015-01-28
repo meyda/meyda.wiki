@@ -1,34 +1,3 @@
-is a javascript audio feature extraction library designed for and implemented in the [Web Audio API](https://github.com/WebAudio/web-audio-api "Web Audio API").
-
-[hughrawlinson](https://github.com/hughrawlinson "Hugh Rawlinson") | [nevosegal](https://github.com/nevosegal "Nevo Segal") | [jakubfiala](https://github.com/jakubfiala "Jakub Fiala")
-
-###Currently supported features
-#####(inspired by the [yaafe](http://yaafe.sourceforge.net "yaafe") library)
-
-+ rms
-+ energy
-+ zcr
-+ complexSpectrum
-+ amplitudeSpectrum
-+ powerSpectrum
-+ spectralCentroid
-+ spectralFlatness
-+ spectralSlope
-+ spectralRolloff
-+ spectralSpread
-+ spectralSkewness
-+ spectralKurtosis
-+ loudness
-	- specific
-	- total
-+ perceptualSpread
-+ perceptualSharpness
-+ mfcc
-
-For a detailed description of the above features (and other functions in Meyda), see the [docs.md](https://github.com/hughrawlinson/meyda/blob/master/docs.md "docs.md") file.
-
-###Setup
-
 _Supported Browsers: Chrome, Firefox, Opera. Safari works, unless you're using a MediaElementSource._
 
 Download [meyda.min.js](https://github.com/hughrawlinson/meyda/blob/master/meyda.min.js "meyda.min.js") and include it within the `<head>` tag your HTML.
@@ -81,8 +50,3 @@ setTimeout(function() {
 You can obtain information about the extractors' output by querying the `featureInfo` object
 `meyda.featureInfo['zcr'].type;`
 The return type of features can be either 'Number', 'Array', or 'multipleArrays', and the object definition can be found in `meyda.js`.
-
-###Acknowledgements
-
-This library is using the [jsfft](https://github.com/dntj/jsfft "jsfft") implementation by [Nick Jones](https://github.com/dntj "Nick Jones") released under the MIT License.
-The authors would like to thank [Rebecca Fiebrink](https://twitter.com/RebeccaFiebrink "Rebecca Fiebrink") for essential guidance and support.
