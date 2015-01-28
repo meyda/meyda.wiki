@@ -1,84 +1,95 @@
 *Following is a list of supported features with their explanations. Unless stated otherwise, extraction algorithms have been adapted from the [yaafe](http://yaafe.sourceforge.net) library.*
 
 ##Time-domain features
-###RMS
+###RMS: `rms`
 
 The root mean square of the waveform calculated in the time domain to indicate its loudness. Corresponds to the ‘Energy’ feature in YAAFE, adapted from Loy’s Musimathics [1].
 
-###Energy
+###Energy: `energy`
 
 The infinite integral of the squared signal. According to Lathi [2].
 
-###ZCR
+###ZCR: `zcr`
 
 The number of times that the signal crosses the zero value in the buffer. Corresponds to ZCR in jAudio.
 
-###AmplitudeSpectrum
+##Spectral Features
+
+###AmplitudeSpectrum: `amplitudeSpectrum`
 
 Frequency domain amplitude spectrum, a transformation from the complex FFT.
 
-###Power Spectrum
+###Power Spectrum: `powerSpectrum`
 
 Frequency domain power spectrum, a transformation from the complex FFT.
 
-###Spectral Centroid
+###Spectral Centroid: `spectralCentroid`
 
 An indicator of the brightness of a given spectrum, represents the spectral centre of gravity.
 
-###Spectral Flatness
+###Spectral Flatness: `spectralFlatness`
 
 The flatness of the spectrum as represented by the ra- tio between the geometric and arithmetic means. It is an indicator of the ‘noisiness’ of a sound.
 
-###Spectral Slope
+###Spectral Slope: `spectralSlope`
 
 A measure of how ‘inclined’ the shape of the spectrum is. Calculated by performing linear regression on the amplitude spectrum.
 
-###Spectral Rolloff
+###Spectral Rolloff: `spectralRolloff`
 
 The frequency below which is contained 99% of the energy of the spectrum.
 
-###Spectral Spread
+###Spectral Spread: `spectralSpread`
 
 Indicates the "fullness" of the spectrum.
 
-###Spectral Skewness
+###Spectral Skewness: `spectralSkewness`
 
 Indicates whether or not the spectrum is skewed towards a particular range of values.
 
-###Spectral Kurtosis
+###Spectral Kurtosis: `spectralKurtosis`
 
 The "pointedness" of a spectrum, can be used to indicate "pitchiness".
 
 ##Perceptual features
 
-###Loudness
+###Loudness: `loudness`
 
-The loudness of the spectrum as perceived by a hu- man, using Bark bands. Outputs an object consisting of Specific Loudness (calculated for each Bark band) and Total Loudness (a sum of the specific loudness co- efficients).
+The loudness of the spectrum as perceived by a hu- man, using Bark bands. Outputs an object consisting of Specific Loudness (`.specific` – calculated for each Bark band) and Total Loudness (`total` – a sum of the specific loudness co- efficients).
 
-###Perceptual Spread
+###Perceptual Spread: `perceptualSpread`
 
 How "full" a human will perceive the sound to be.
 
-###Perceptual Sharpness
+###Perceptual Sharpness: `perceptualSharpness`
 
 Perceived sharpness of the loudness Bark coefficients.
 
-###Mel-Frequency Cepstral Coefficients
+###Mel-Frequency Cepstral Coefficients: `mfcc`
 
 A widely used metric for describing timbral characteristics based on the Mel scale. Implemented according to Huang [3], Davis [4], Grierson [5] and the [librosa](https://github.com/bmcfee/librosa) library.
 
 ##Utility extractors
 
-###Complex Spectrum
+###Complex Spectrum: `complexSpectrum`
 
 A `ComplexArray` object carrying both real and imaginary parts of the FFT.
 
-###Buffer
+###Buffer: `buffer`
 
 A simple `Float32Array` of sample values
 
+##Windowing functions
+
+###Hanning: `Meyda.windowing(signalToBeWindowed, "hanning");`
+###Hamming: `Meyda.windowing(signalToBeWindowed, "hamming");`
+
 [1] G. Loy, Musimathics: *The Mathematical Foundations of Music*, Volume 1. The MIT Press, 2006.
+
 [2] B. P. Lathi, *Modern Digital and Analog Communication Systems* 3e Osece. Oxford University Press, 3rd ed., 1998.
+
 [3] X. Huang, A. Acero, and H.-W. Hon, *Spoken Language Processing: A Guide to Theory, Algorithm, and System Development.* Upper Saddle River, NJ, USA: Prentice Hall PTR, 1st ed., 2001.
+
 [4] S. Davis and P. Mermelstein, “Comparison of parametric representations for monosyllabic word recognition in continuously spoken sentences,” *Acoustics, Speech and Signal Processing, IEEE Transactions on*, vol. 28, pp. 357–366, Aug 1980.
+
 [5] M. Grierson, “Maximilian: A cross platform c++ audio synthesis library for artists learning to program.,” in *Proceedings of International Computer Music Conference,* 2010.
