@@ -1,4 +1,3 @@
-# Meyda Roadmap
 This document outlines the intended roadmap for the continued development of the Meyda project. Disclaimer: Nothing is set in stone. Features may be pulled forward or pushed back depending on user feedback, time spent fixing bugs, and many other factors.
 
 Please add feature requests as issues before adding them to this document.
