@@ -1,26 +1,84 @@
 *Following is a list of supported features with their explanations. Unless stated otherwise, extraction algorithms have been adapted from the [yaafe](http://yaafe.sourceforge.net) library.*
 
-##RMS
+##Time-domain features
+###RMS
 
 The root mean square of the waveform calculated in the time domain to indicate its loudness. Corresponds to the ‘Energy’ feature in YAAFE, adapted from Loy’s Musimathics [1].
 
-+ energy
-+ zcr
-+ complexSpectrum
-+ amplitudeSpectrum
-+ powerSpectrum
-+ spectralCentroid
-+ spectralFlatness
-+ spectralSlope
-+ spectralRolloff
-+ spectralSpread
-+ spectralSkewness
-+ spectralKurtosis
-+ loudness
-	- specific
-	- total
-+ perceptualSpread
-+ perceptualSharpness
-+ mfcc
+###Energy
 
-[1] G. Loy, Musimathics: The Mathematical Foundations of Music, Volume 1. The MIT Press, 2006.
+The infinite integral of the squared signal. According to Lathi [2].
+
+###ZCR
+
+The number of times that the signal crosses the zero value in the buffer. Corresponds to ZCR in jAudio.
+
+###AmplitudeSpectrum
+
+Frequency domain amplitude spectrum, a transformation from the complex FFT.
+
+###Power Spectrum
+
+Frequency domain power spectrum, a transformation from the complex FFT.
+
+###Spectral Centroid
+
+An indicator of the brightness of a given spectrum, represents the spectral centre of gravity.
+
+###Spectral Flatness
+
+The flatness of the spectrum as represented by the ra- tio between the geometric and arithmetic means. It is an indicator of the ‘noisiness’ of a sound.
+
+###Spectral Slope
+
+A measure of how ‘inclined’ the shape of the spectrum is. Calculated by performing linear regression on the amplitude spectrum.
+
+###Spectral Rolloff
+
+The frequency below which is contained 99% of the energy of the spectrum.
+
+###Spectral Spread
+
+Indicates the "fullness" of the spectrum.
+
+###Spectral Skewness
+
+Indicates whether or not the spectrum is skewed towards a particular range of values.
+
+###Spectral Kurtosis
+
+The "pointedness" of a spectrum, can be used to indicate "pitchiness".
+
+##Perceptual features
+
+###Loudness
+
+The loudness of the spectrum as perceived by a hu- man, using Bark bands. Outputs an object consisting of Specific Loudness (calculated for each Bark band) and Total Loudness (a sum of the specific loudness co- efficients).
+
+###Perceptual Spread
+
+How "full" a human will perceive the sound to be.
+
+###Perceptual Sharpness
+
+Perceived sharpness of the loudness Bark coefficients.
+
+###Mel-Frequency Cepstral Coefficients
+
+A widely used metric for describing timbral characteristics based on the Mel scale. Implemented according to Huang [3], Davis [4], Grierson [5] and the [librosa](https://github.com/bmcfee/librosa) library.
+
+##Utility extractors
+
+###Complex Spectrum
+
+A `ComplexArray` object carrying both real and imaginary parts of the FFT.
+
+###Buffer
+
+A simple `Float32Array` of sample values
+
+[1] G. Loy, Musimathics: *The Mathematical Foundations of Music*, Volume 1. The MIT Press, 2006.
+[2] B. P. Lathi, *Modern Digital and Analog Communication Systems* 3e Osece. Oxford University Press, 3rd ed., 1998.
+[3] X. Huang, A. Acero, and H.-W. Hon, *Spoken Language Processing: A Guide to Theory, Algorithm, and System Development.* Upper Saddle River, NJ, USA: Prentice Hall PTR, 1st ed., 2001.
+[4] S. Davis and P. Mermelstein, “Comparison of parametric representations for monosyllabic word recognition in continuously spoken sentences,” *Acoustics, Speech and Signal Processing, IEEE Transactions on*, vol. 28, pp. 357–366, Aug 1980.
+[5] M. Grierson, “Maximilian: A cross platform c++ audio synthesis library for artists learning to program.,” in *Proceedings of International Computer Music Conference,* 2010.
