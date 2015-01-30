@@ -21,5 +21,5 @@ Feedback can be sent to any of the core team via however you want. Our email add
 2. Check you've got grunt-cli installed. If not, it's `npm install -g grunt-cli`. If you've not got npm installed, Google it!
 3. `npm install`
 4. `grunt`
-5. `git add . & git commit`
+5. `git add .` & `git commit`
 6. Pat yourself on the back for a job well done.
