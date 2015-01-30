@@ -16,7 +16,7 @@ We welcome any and all contributions to Meyda, including filing issues, feature 
 
 Feedback can be sent to any of the core team via however you want. Our email addresses are available in the [Web Audio Conference Paper](doc.gold.ac.uk/~mu202hr/publications/RawlinsonSegalFiala_WAC2015.pdf), we're all easily accessible on Twitter. If we have enough interest, we may establish a mailing list.
 
-## Updating `meyda.min.js`
+### Updating `meyda.min.js`
 1. Remember to do it.
 2. Check you've got grunt-cli installed. If not, it's `npm install -g grunt-cli`. If you've not got npm installed, Google it!
 3. `npm install`
