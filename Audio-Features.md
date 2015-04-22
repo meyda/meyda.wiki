@@ -38,7 +38,7 @@ An indicator of the brightness of a given spectrum, represents the spectral cent
 ###Spectral Flatness
 `spectralFlatness`
 
-The flatness of the spectrum as represented by the ra- tio between the geometric and arithmetic means. It is an indicator of the ‘noisiness’ of a sound.
+The flatness of the spectrum as represented by the ratio between the geometric and arithmetic means. It is an indicator of the ‘noisiness’ of a sound.
 
 ###Spectral Slope
 `spectralSlope`
@@ -72,7 +72,7 @@ The "pointedness" of a spectrum, can be used to indicate "pitchiness".
 ###Loudness
 `loudness`
 
-The loudness of the spectrum as perceived by a hu- man, using Bark bands. Outputs an object consisting of Specific Loudness ( `.specific` – calculated for each Bark band) and Total Loudness ( `.total` – a sum of the specific loudness co- efficients).
+The loudness of the spectrum as perceived by a human, using Bark bands. Outputs an object consisting of Specific Loudness ( `.specific` – calculated for each Bark band) and Total Loudness ( `.total` – a sum of the specific loudness coefficients).
 
 ###Perceptual Spread
 `perceptualSpread`
