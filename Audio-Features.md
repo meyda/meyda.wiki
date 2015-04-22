@@ -11,7 +11,8 @@ The root mean square of the waveform calculated in the time domain to indicate i
 
 The infinite integral of the squared signal. According to Lathi [2].
 
-###ZCR: `zcr`
+###ZCR 
+`zcr`
 
 The number of times that the signal crosses the zero value in the buffer. Corresponds to ZCR in jAudio.
 
