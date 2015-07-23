@@ -6,7 +6,7 @@ Download [meyda.min.js](https://github.com/hughrawlinson/meyda/blob/master/meyda
 <script type="text/javascript" src="meyda.min.js"></script>
 ```
 
-In your javascript, initialize Meyda with the desired buffer size as follows:
+In your javascript, initialise Meyda with the desired buffer size as follows:
 ```js
 // get context
 window.AudioContext = window.AudioContext || window.webkitAudioContext;
@@ -30,7 +30,7 @@ You can also pass an array of strings to get multiple features at a time
 var myFeatures = meyda.get(["rms", "loudness", "spectralCentroid"]);
 ```
 
-Alternatively, you can use synchronized buffer-by-buffer extraction by specifying a callback when constructing Meyda
+Alternatively, you can use synchronised buffer-by-buffer extraction by specifying a callback when constructing Meyda
 ```js
 //instantiate new meyda
 var meyda = new Meyda({
@@ -38,6 +38,7 @@ var meyda = new Meyda({
   "source":source,
   "bufferSize":512,
   "windowingFunction":"hamming"|"hanning" //optional
+  "callback":Function //optional callback in which to receive the features for each buffer
 });
 
 //commence extraction with specified features
@@ -47,13 +48,6 @@ meyda.start(["zcr", "spectralSlope"]);
 setTimeout(function() {
 	meyda.stop();
 }, 3000);
-
 ```
-
-You can obtain information about the extractors' output by querying the `featureInfo` object
-`meyda.featureInfo['zcr'].type;`
-The return type of features can be either 'Number', 'Array', or 'multipleArrays', and the object definition can be found in `meyda.js`.
-
-Furthermore, you can change the windowing function used internally by Meyda, e.g. `meyda.windowingFunction = "hanning";`. You can also access the windowing function and use it externally by calling e.g. `meyda.windowing(signalToBeWindowed, "hamming");`, where `signalToBeWindowed` is a Javascript array.
 
 See the [Audio Features](audio-features) section for detailed information on currently supported features and windowing functions.
