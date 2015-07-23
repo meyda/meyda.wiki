@@ -30,11 +30,14 @@ You can also pass an array of strings to get multiple features at a time
 var myFeatures = meyda.get(["rms", "loudness", "spectralCentroid"]);
 ```
 
-Alternatively, you can use snychronized buffer-by-buffer extraction by specifying a callback when constructing Meyda
+Alternatively, you can use synchronized buffer-by-buffer extraction by specifying a callback when constructing Meyda
 ```js
-//instantiate new meyda with callback
-var meyda = new Meyda(context, source, 512, function(output){
-	myFeatures = output;
+//instantiate new meyda
+var meyda = new Meyda({
+  "audioContext":context,
+  "source":source,
+  "bufferSize":512,
+  "windowingFunction":"hamming"|"hanning" //optional
 });
 
 //commence extraction with specified features
