@@ -21,3 +21,5 @@ Feedback can be sent to any of the core team via however you want. Our email add
 2. `npm run default`
 3. This will run tests, so make sure they all pass and try and make sure any new code you're submitting is covered properly.
 4. Pat yourself on the back for a job well done.
+
+As a quick aside, because of the workflow for updating code coverage building meyda will not automatically run code coverage. You can do this yourself by running `npm run coverage`, which will return a coverage report, but will not post the data to our monitoring service (this would require distributing the secret, which seems like a bad idea).
