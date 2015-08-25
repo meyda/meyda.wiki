@@ -16,10 +16,8 @@ We welcome any and all contributions to Meyda, including filing issues, feature 
 
 Feedback can be sent to any of the core team via however you want. Our email addresses are available in the [Web Audio Conference Paper](doc.gold.ac.uk/~mu202hr/publications/RawlinsonSegalFiala_WAC2015.pdf), we're all easily accessible on Twitter. If we have enough interest, we may establish a mailing list.
 
-### Updating `meyda.min.js`
+### Build the project
 1. Remember to do it.
-2. Check you've got grunt-cli installed. If not, it's `npm install -g grunt-cli`. If you've not got npm installed, Google it!
-3. `npm install`
-4. `grunt`
-5. `git add .` & `git commit`
-6. Pat yourself on the back for a job well done.
+2. `npm run default`
+3. This will run tests, so make sure they all pass and try and make sure any new code you're submitting is covered properly.
+4. Pat yourself on the back for a job well done.
