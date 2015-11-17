@@ -1,6 +1,6 @@
 _Supported Browsers: Chrome, Firefox, Opera. Safari works, unless you're using a MediaElementSource._
 
-Download [meyda.min.js](https://github.com/hughrawlinson/meyda/blob/master/meyda.min.js "meyda.min.js") and include it within the `<head>` tag your HTML.
+Download [meyda.min.js](https://github.com/hughrawlinson/meyda/blob/master/dist/web/meyda.min.js "meyda.min.js") and include it within the `<head>` tag your HTML.
 
 ```html
 <script type="text/javascript" src="meyda.min.js"></script>
