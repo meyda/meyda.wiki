@@ -1,13 +1,12 @@
-We welcome any and all contributions to Meyda, including filing issues, feature requests, pull requests, feedback, and any other comments. The core contributors are quite limited on time, so we'd really appreciate if you could stick to the following few rules:
+We welcome any and all contributions to Meyda, including filing issues, feature requests, pull requests, feedback, and any other comments. Please familiarise yourself with our [Contributor Covenant](https://github.com/hughrawlinson/meyda/wiki/Contributor-Covenant). The core contributors are quite limited on time, so we'd really appreciate if you could stick to the following few rules:
 
 ### Filing issues
-* _Above all, please be respectful. Everyone involved is donating their spare time, and even if they have a stupid opinion, they don't deserve disrespect. This isn't the Linux kernel here!_
 * Bug reports
   * Please include comprehensive instructions for us to reproduce the bug. If you can include the source, please do.
   * If you have the time, please consider finding the problem within Meyda yourself, and if you're feeling generous have a go at fixing it and submitting a pull request.
 * Feature requests
-  * Keep in mind that the core contributors are (currently) three undergraduate students in our final year working flat out on our final dissertations, and are not full time Meyda developers.
-  * If there's a feature you really want that we don't yet support, please consider implementing it yourself and submitting a pull request "for the good of all of us, except the ones who are dead" - GlaDOS, 20##.
+  * Keep in mind that the core contributors are not full time Meyda developers.
+  * If there's a feature you really want that we don't yet support, please consider implementing it yourself and submitting a pull request.
 * Pull Requests
   * _THANK YOU!_
   * Please try and stick to a similar coding style to what currently exists. We intend to include a specified style in the future, but for now just try not to deviate too much.
