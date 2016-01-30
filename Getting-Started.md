@@ -22,22 +22,22 @@ Meyda provides an interface for offline feature extraction, using the `extract` 
 
 It is also possible to extract features offline using a CLI. In order to start using it, run the following command from the `bin` directory:
 
-`node ./cli.js [INPUT_PATH] [FEATURES]`
+`meyda [INPUT_PATH] [FEATURES]`
 
 Where `[INPUT_PATH]` is the full path to the input audio file, and `[FEATURES]` are the features you would like to extract (separated by space if there when there multiple of them).
 By default, the CLI will print the results to the console. It is also possible to save the results directly to a text file using the `--o` flag, like so:
 
-`node ./cli.js [INPUT_PATH] [FEATURES] --o=[OUTPUT_PATH]`
+`meyda [INPUT_PATH] [FEATURES] --o=[OUTPUT_PATH]`
 
 There are two options for the output format, either `CSV` (Default) or `JSON`, and this can be changed like so:
 
-`node ./cli.js [INPUT_PATH] [FEATURES] --o=[OUTPUT_PATH] --format=[FORMAT]`
+`meyda [INPUT_PATH] [FEATURES] --o=[OUTPUT_PATH] --format=[FORMAT]`
 
 It is possible to change the buffer size using the `--bs` flag (512 samples is default) and the type of windowing function using the `--w` flag (Hanning is default). The CLI supports all the windows supported by Meyda.
 
 If you prefer piping the output, you can use the -p flag, which disables some of the logging and leaves you with only the extracted data. For example:
 
-`node ./cli.js [INPUT_PATH] [FEATURES] -p | pbcopy`
+`meyda [INPUT_PATH] [FEATURES] -p | pbcopy`
 
 No need to memorise all this, `-h` displays the help menu.
 
