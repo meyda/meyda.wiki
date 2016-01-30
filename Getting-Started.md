@@ -18,6 +18,30 @@ Meyda provides an interface for offline feature extraction, using the `extract` 
 
 `feature` can be either the name of an audio feature extractor as a string, or a list of strings, all of which are names of audio feature extractors. `Meyda.extract` will return a list of audio features in the order in which you asked for them. A list of valid feature extractors can be found [on our wiki](https://github.com/hughrawlinson/meyda/wiki/Audio-Features).
 
+### Using the Command-line Interface (CLI)
+
+It is also possible to extract features offline using a CLI. In order to start using it, run the following command from the `bin` directory:
+
+`node ./cli.js [INPUT_PATH] [FEATURES]`
+
+Where `INPUT_PATH` is the full path to the input audio file, and `FEATURES` are of features you would like to extract (separated by space if there when there multiple of them).
+By default, the CLI will print the results to the console. It is also possible to save the results directly to a text file using the `--o` flag, like so:
+
+`node ./cli.js [INPUT_PATH] [FEATURES] --o=[OUTPUT_PATH]`
+
+There are two options for the output format, either `CSV` (Default) or `JSON`, and this can be changed like so:
+
+`node ./cli.js [INPUT_PATH] [FEATURES] --o=[OUTPUT_PATH] --format=[FORMAT]`
+
+It is possible to change the buffer size using the `--bs` flag (512 samples is default) and the type of windowing function using the `--w` flag (Hanning is default). The CLI supports all the windows supported by Meyda.
+
+If you prefer piping the output, you can use the -p flag, which disables some of the logging and leaves you with only the extracted data. For example:
+
+`node ./cli.js [INPUT_PATH] [FEATURES] -p | pbcopy`
+
+No need to memorise all this, `-h` displays the help menu.
+
+
 ## Feature Extraction with the Web Audio API
 
 Meyda provides an interface for extracting features from audio in an instance of the Web Audio Context. This works in most major browsers that have an up-to-date implementation of the web audio API. Your milage with the `node-web-audio-api` package, which implements the web audio API for a Node.js context, may vary.
