@@ -41,6 +41,7 @@ If you prefer piping the output, you can use the -p flag, which disables some of
 
 No need to memorise all this, `-h` displays the help menu.
 
+*Please note, the CLI currently only supports mono `wav` files. If a multi-channel input is passed, it will only analyse the first channel and discard the rest.*
 
 ## Feature Extraction with the Web Audio API
 
