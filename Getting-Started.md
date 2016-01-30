@@ -16,7 +16,9 @@ Meyda provides an interface for offline feature extraction, using the `extract` 
 
 `Meyda.extract(feature, signal);`
 
-`feature` can be either the name of an audio feature extractor as a string, or a list of strings, all of which are names of audio feature extractors. `Meyda.extract` will return a list of audio features in the order in which you asked for them. A list of valid feature extractors can be found [on our wiki](https://github.com/hughrawlinson/meyda/wiki/Audio-Features).
+`feature` can be either the name of an audio feature extractor as a string, or a list of strings, all of which are names of audio feature extractors. `signal` is an `Array` or a `Float32Array` of length equal to the buffer size. The buffer size can be changed by setting `Meyda.bufferSize`.
+
+`Meyda.extract` will return a list of audio features in the order in which you asked for them. A list of valid feature extractors can be found [on our wiki](https://github.com/hughrawlinson/meyda/wiki/Audio-Features).
 
 ### Using the Command-line Interface (CLI)
 
@@ -57,7 +59,7 @@ First, you will have to create a `MeydaAnalyzer`.
 
 The options object contains some information that Meyda needs to properly extract audio features. It is of the following form:
 
-```JSON
+```js
 {
   "audioContext":context, // required
   "source":source, // required
