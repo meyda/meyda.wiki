@@ -56,6 +56,7 @@ The options object contains some information that Meyda needs to properly extrac
 
 `MeydaAnalyzer` exposes a number of methods:
 
-`MeydaAnalyzer.start(features);` takes a bundle of features and starts extracting them.
+`MeydaAnalyzer.start(features)` takes a bundle of features and starts extracting them.
 `MeydaAnalyzer.stop()` makes the `MeydaAnalyzer` stop extracting features on input audio.
 `MeydaAnalyzer.setSource(source)` takes a Web Audio API AudioNode, and sets that as the node to extract audio features from.
+`MeydaAnalyzer.get(features)` gets the features from the most recent frame of audio, regardless of whether or not extraction is running.
