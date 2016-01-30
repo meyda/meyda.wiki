@@ -115,6 +115,14 @@ A simple `Float32Array` of sample values
 ###Hamming
 `Meyda.windowing(signalToBeWindowed, "hamming");`
 
+###Blackman
+`Meyda.windowing(signalToBeWindowed, "blackman");`
+
+###Sine
+`Meyda.windowing(signalToBeWindowed, "sine");`
+
+###Rectangular (no window)
+`Meyda.windowing(signalToBeWindowed, "rect");`
 <br>
 <br> 
 
