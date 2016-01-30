@@ -20,7 +20,11 @@ Meyda provides an interface for offline feature extraction, using the `extract` 
 
 ### Using the Command-line Interface (CLI)
 
-It is also possible to extract features offline using a CLI. In order to start using it, run the following command from the `bin` directory:
+It is also possible to extract features offline using a CLI. In order to start using it, use npm to install Meyda globally:
+
+`$> npm install -g meyda`
+
+You can then extract features offline from an audio file with Meyda!
 
 `$> meyda [INPUT_PATH] [FEATURES]`
 
