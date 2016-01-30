@@ -1,4 +1,4 @@
-# Importing Meyda
+## Importing Meyda
 
 To import Meyda for node, you can:
 
@@ -10,7 +10,7 @@ To import Meyda in web, you can:
 
 Meyda will then be accessible in your scope as an object called `Meyda`;
 
-# Offline Feature Extraction
+## Offline Feature Extraction
 
 Meyda provides an interface for offline feature extraction, using the `extract` method.
 
@@ -18,7 +18,7 @@ Meyda provides an interface for offline feature extraction, using the `extract` 
 
 `feature` can be either the name of an audio feature extractor as a string, or a list of strings, all of which are names of audio feature extractors. `Meyda.extract` will return a list of audio features in the order in which you asked for them. A list of valid feature extractors can be found [on our wiki](https://github.com/hughrawlinson/meyda/wiki/Audio-Features).
 
-# Feature Extraction with the Web Audio API
+## Feature Extraction with the Web Audio API
 
 Meyda provides an interface for extracting features from audio in an instance of the Web Audio Context. This works in most major browsers that have an up-to-date implementation of the web audio API. Your milage with the `node-web-audio-api` package, which implements the web audio API for a Node.js context, may vary.
 
