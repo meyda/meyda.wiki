@@ -8,7 +8,7 @@ To import Meyda in web, you can:
 
 `<script src="meyda.min.js"></script>`
 
-Meyda will then be accessible in your scope as an object called `Meyda`;
+You can get meyda.min.js from [unpkg](https://unpkg.com/meyda/dist/web/meyda.min.js) the npm cdn. Meyda will then be accessible in your scope as an object called `Meyda`;
 
 ## Offline Feature Extraction
 
