@@ -1,90 +1,90 @@
 *Following is a list of supported features with their explanations. Unless stated otherwise, extraction algorithms have been adapted from the [yaafe](http://yaafe.sourceforge.net) library.*
 
-##Time-domain features
-###RMS
+## Time-domain features
+### RMS
 `rms`
 
 The root mean square of the waveform calculated in the time domain to indicate its loudness. Corresponds to the ‘Energy’ feature in YAAFE, adapted from Loy’s Musimathics [1].
 
-###Energy
+### Energy
 `energy`
 
 The infinite integral of the squared signal. According to Lathi [2].
 
-###ZCR 
+### ZCR 
 `zcr`
 
 The number of times that the signal crosses the zero value in the buffer. Corresponds to ZCR in jAudio.
 
 <br>
 <br> 
-##Spectral Features
+## Spectral Features
 
-###AmplitudeSpectrum
+### AmplitudeSpectrum
 `amplitudeSpectrum`
 
 Frequency domain amplitude spectrum, a transformation from the complex FFT.
 
-###Power Spectrum
+### Power Spectrum
 `powerSpectrum`
 
 Frequency domain power spectrum, a transformation from the complex FFT.
 
-###Spectral Centroid
+### Spectral Centroid
 `spectralCentroid`
 
 An indicator of the brightness of a given spectrum, represents the spectral centre of gravity.
 
-###Spectral Flatness
+### Spectral Flatness
 `spectralFlatness`
 
 The flatness of the spectrum as represented by the ratio between the geometric and arithmetic means. It is an indicator of the ‘noisiness’ of a sound.
 
-###Spectral Slope
+### Spectral Slope
 `spectralSlope`
 
 A measure of how ‘inclined’ the shape of the spectrum is. Calculated by performing linear regression on the amplitude spectrum.
 
-###Spectral Rolloff
+### Spectral Rolloff
 `spectralRolloff`
 
 The frequency below which is contained 99% of the energy of the spectrum.
 
-###Spectral Spread
+### Spectral Spread
 `spectralSpread`
 
 Indicates the "fullness" of the spectrum.
 
-###Spectral Skewness
+### Spectral Skewness
 `spectralSkewness`
 
 Indicates whether or not the spectrum is skewed towards a particular range of values.
 
-###Spectral Kurtosis
+### Spectral Kurtosis
 `spectralKurtosis`
 
 The "pointedness" of a spectrum, can be used to indicate "pitchiness".
 
 <br>
 <br> 
-##Perceptual features
+## Perceptual features
 
-###Loudness
+### Loudness
 `loudness`
 
 The loudness of the spectrum as perceived by a human, using Bark bands. Outputs an object consisting of Specific Loudness ( `.specific` – calculated for each Bark band) and Total Loudness ( `.total` – a sum of the specific loudness coefficients).
 
-###Perceptual Spread
+### Perceptual Spread
 `perceptualSpread`
 
 How "full" a human will perceive the sound to be.
 
-###Perceptual Sharpness
+### Perceptual Sharpness
 `perceptualSharpness`
 
 Perceived sharpness of the loudness Bark coefficients.
 
-###Mel-Frequency Cepstral Coefficients
+### Mel-Frequency Cepstral Coefficients
 `mfcc`
 
 A widely used metric for describing timbral characteristics based on the Mel scale. Implemented according to Huang [3], Davis [4], Grierson [5] and the [librosa](https://github.com/bmcfee/librosa) library.
@@ -92,14 +92,14 @@ A widely used metric for describing timbral characteristics based on the Mel sca
 <br>
 <br> 
 
-##Utility extractors
+## Utility extractors
 
-###Complex Spectrum
+### Complex Spectrum
 `complexSpectrum`
 
 A `ComplexArray` object carrying both real and imaginary parts of the FFT.
 
-###Buffer
+### Buffer
 `buffer`
 
 A simple `Float32Array` of sample values
@@ -107,21 +107,21 @@ A simple `Float32Array` of sample values
 <br>
 <br> 
 
-##Windowing functions
+## Windowing functions
 
-###Hanning
+### Hanning
 `Meyda.windowing(signalToBeWindowed, "hanning");`
 
-###Hamming
+### Hamming
 `Meyda.windowing(signalToBeWindowed, "hamming");`
 
-###Blackman
+### Blackman
 `Meyda.windowing(signalToBeWindowed, "blackman");`
 
-###Sine
+### Sine
 `Meyda.windowing(signalToBeWindowed, "sine");`
 
-###Rectangular (no window)
+### Rectangular (no window)
 `Meyda.windowing(signalToBeWindowed, "rect");`
 <br>
 <br> 
