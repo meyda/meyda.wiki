@@ -1,6 +1,7 @@
-*Following is a list of supported features with their explanations. Unless stated otherwise, extraction algorithms have been adapted from the [yaafe](http://yaafe.sourceforge.net) library.*
+* Following is a list of supported features with their explanations. Unless stated otherwise, extraction algorithms have been adapted from the [yaafe](http://yaafe.sourceforge.net) library.*
 
 ## Time-domain features
+
 ### RMS
 `rms`
 
@@ -16,8 +17,6 @@ The infinite integral of the squared signal. According to Lathi [2].
 
 The number of times that the signal crosses the zero value in the buffer. Corresponds to ZCR in jAudio.
 
-<br>
-<br> 
 ## Spectral Features
 
 ### AmplitudeSpectrum
@@ -39,6 +38,11 @@ An indicator of the brightness of a given spectrum, represents the spectral cent
 `spectralFlatness`
 
 The flatness of the spectrum as represented by the ratio between the geometric and arithmetic means. It is an indicator of the ‘noisiness’ of a sound.
+
+### Spectral Flux
+`spectralFlux`
+
+A measure of the difference between the current spectrum and that of the previous frame. Often corresponds to perceptual roughness.
 
 ### Spectral Slope
 `spectralSlope`
@@ -65,8 +69,6 @@ Indicates whether or not the spectrum is skewed towards a particular range of va
 
 The "pointedness" of a spectrum, can be used to indicate "pitchiness".
 
-<br>
-<br> 
 ## Perceptual features
 
 ### Loudness
