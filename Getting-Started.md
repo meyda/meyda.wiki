@@ -2,13 +2,17 @@
 
 To import Meyda for node, you can:
 
+`import Meyda from 'Meyda';`  
+or  
 `var Meyda = require('meyda');`
 
 To import Meyda in web, you can:
 
 `<script src="meyda.min.js"></script>`
 
-You can get meyda.min.js from [unpkg](https://unpkg.com/meyda/dist/web/meyda.min.js) the npm cdn. Meyda will then be accessible in your scope as an object called `Meyda`;
+You can get meyda.min.js from [unpkg](https://unpkg.com/meyda/dist/web/meyda.min.js) the npm cdn. Meyda will then be accessible in your scope as an object called `Meyda`.
+
+*Since v4.0.4, Meyda is packaged for web as a [UMD (Universal Module Definition)](https://github.com/umdjs/umd) package, supporting CommonJS, AMD, node environments and the global window scope.*
 
 ## Offline Feature Extraction
 
