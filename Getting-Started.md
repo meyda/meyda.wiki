@@ -69,7 +69,7 @@ The options object contains some information that Meyda needs to properly extrac
   "source":source, // required
   "bufferSize": 512, // required
   "windowingFunction": "hamming", // optional
-  "featureExtractors": ["rms"] // optional - A string, or an array of strings containing the names of features you wish to extract.
+  "featureExtractors": ["rms"], // optional - A string, or an array of strings containing the names of features you wish to extract.
   "callback": Function // optional callback in which to receive the features for each buffer
 }
 ```
