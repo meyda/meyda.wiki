@@ -2,7 +2,7 @@
 
 To import Meyda for node, you can:
 
-`import Meyda from 'Meyda';`  
+`import Meyda from 'meyda';`  
 or  
 `var Meyda = require('meyda');`
 
