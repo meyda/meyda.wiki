@@ -68,6 +68,7 @@ The options object contains some information that Meyda needs to properly extrac
   "audioContext":context, // required
   "source":source, // required
   "bufferSize": 512, // required
+  "hopSize": 256, // optional
   "windowingFunction": "hamming", // optional
   "featureExtractors": ["rms"], // optional - A string, or an array of strings containing the names of features you wish to extract.
   "callback": Function // optional callback in which to receive the features for each buffer
@@ -83,6 +84,7 @@ The options object contains some information that Meyda needs to properly extrac
 * `bufferSize` is the size of each frame of audio on which to extract features
   * Smaller buffers give higher time-resolution data, but in some cases lose out on accuracy, whereas larger buffers return data less often, but are more accurate
   * The bufferSize must be an integer that is a power of two.
+* `hopSize` is the number of samples between the starts of consecutive frames. Setting it to less than `bufferSize` causes frames to overlap, meaning that the feature will change more smoothly over time. Defaults to the value of `bufferSize`.
 * `windowingFunction` is a name of a windowing function that will be applied to your signal before feature extraction. It can be one of:
   * `["blackman", "sine", "hanning", "hamming"]`
 * `featureExtractors`
