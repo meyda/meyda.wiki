@@ -69,6 +69,11 @@ Indicates whether or not the spectrum is skewed towards a particular range of va
 
 The "pointedness" of a spectrum, can be used to indicate "pitchiness".
 
+### Chroma
+`chroma`
+
+Calculates the spectral energy of the signal for each chromatic pitch class (C, C♯, D, D♯, E, F, F♯, G, G♯, A, A♯, B). Often used to analyse the harmonic content of recorded music, such as in chord or key detection.
+
 ## Perceptual features
 
 ### Loudness
