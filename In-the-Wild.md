@@ -11,3 +11,7 @@ Have you used Meyda in your project? We're interested in seeing where Meyda ends
 * [OSEM](https://uduk.org/osem/) by [@uduk](https://github.com/uduk)
 
     A computer generated melody project, optionally users can plug-in their guitar and/or MIDI key controller to dictate input harmonic. Meyda.js is being used to extract audio signal features, such as beat dynamic and music segmentation in order to help OSEM to produce high-quality music melody. It is meant to answer  the question:  "Given an arbitrary backing track (format: wav, mp3) can computer compose?"
+
+* [Picognizer](https://github.com/qurihara/picognizer) by [@qurihara](https://github.com/qurihara)
+
+    > Picognizer is the 100% JavaScript library for detecting synthesized sounds (e.g. sound effects of video games, replayed speech or music, and sound alerts of home appliances). You can run it on your web browser without any server-side systems.
