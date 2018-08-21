@@ -81,7 +81,7 @@ The options object contains some information that Meyda needs to properly extrac
 * `source` is a web audio API node whose output you wish to analyze.
   * `var tune = new Audio('audio/guitar.mp3');`<br>
     `var source = context.createMediaElementSource(tune);`
-* `bufferSize` is the size of each frame of audio on which to extract features
+* `bufferSize` is the size of each frame of audio on which to extract features in samples
   * Smaller buffers give higher time-resolution data, but in some cases lose out on accuracy, whereas larger buffers return data less often, but are more accurate
   * The bufferSize must be an integer that is a power of two.
 * `hopSize` is the number of samples between the starts of consecutive frames. Setting it to less than `bufferSize` causes frames to overlap, meaning that the feature will change more smoothly over time. Defaults to the value of `bufferSize`.
